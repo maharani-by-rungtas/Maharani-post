@@ -1,2 +1,2 @@
 # Maharani-post
-A collection of content and resources on silver items for pooja, including silver pooja thalis, diya lamps, pure silver pooja articles, and idols of gods.
+This repository is dedicated to silver items for pooja, featuring well-structured content, articles, and resources about traditional silverware used in Hindu rituals. From silver pooja thalis and silver diya lamps to pure silver pooja items and silver idols of gods, it highlights the cultural significance, elegance, and timeless appeal of handcrafted silver in spiritual practices and gifting traditions. our website - https://maharanibyrungtas.com/collections/silver-pooja-items
